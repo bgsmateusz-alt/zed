@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Śledzenie Lokalizacji</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📍 Śledzenie Lokalizacji</h1>
+            <p class="subtitle">Śledź swoją lokalizację w czasie rzeczywistym</p>
+        </header>
+
+        <div class="controls">
+            <button id="startTracking" class="btn btn-primary">
+                <span class="icon">▶️</span> Rozpocznij śledzenie
+            </button>
+            <button id="stopTracking" class="btn btn-secondary" disabled>
+                <span class="icon">⏸️</span> Zatrzymaj śledzenie
+            </button>
+            <button id="getCurrentLocation" class="btn btn-info">
+                <span class="icon">📍</span> Pobierz lokalizację
+            </button>
+            <button id="clearHistory" class="btn btn-danger">
+                <span class="icon">🗑️</span> Wyczyść historię
+            </button>
+        </div>
+
+        <div class="status-bar">
+            <div class="status-item">
+                <span class="label">Status:</span>
+                <span id="status" class="value">Nieaktywny</span>
+            </div>
+            <div class="status-item">
+                <span class="label">Lokalizacje:</span>
+                <span id="locationCount" class="value">0</span>
+            </div>
+            <div class="status-item">
+                <span class="label">Ostatnia aktualizacja:</span>
+                <span id="lastUpdate" class="value">-</span>
+            </div>
+        </div>
+
+        <div class="current-location">
+            <h3>📌 Aktualna Lokalizacja</h3>
+            <div class="location-details">
+                <div class="detail-item">
+                    <span class="detail-label">Szerokość:</span>
+                    <span id="currentLat" class="detail-value">-</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Długość:</span>
+                    <span id="currentLng" class="detail-value">-</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Dokładność:</span>
+                    <span id="currentAccuracy" class="detail-value">-</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="map-container">
+            <div id="map"></div>
+        </div>
+
+        <div class="history-section">
+            <h3>📜 Historia Lokalizacji</h3>
+            <div id="locationHistory" class="history-list"></div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

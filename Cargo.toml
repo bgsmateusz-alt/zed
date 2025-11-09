@@ -48,6 +48,7 @@ members = [
     "crates/db",
     "crates/debug_adapter_extension",
     "crates/debugger_tools",
+    "crates/location-tracker",
     "crates/debugger_ui",
     "crates/deepseek",
     "crates/denoise",
