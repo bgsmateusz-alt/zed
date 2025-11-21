@@ -204,6 +204,7 @@ members = [
     "crates/zeta_cli",
     "crates/zlog",
     "crates/zlog_settings",
+    "crates/police_plates_db",
 
     #
     # Extensions
